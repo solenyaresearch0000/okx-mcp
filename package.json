@@ -1,0 +1,21 @@
+{
+  "name": "okx-mcp",
+  "version": "1.0.0",
+  "description": "OKX Market Data MCP Server - Query OKX exchange for market data, order books, trades, and account info",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "okx-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["okx", "mcp", "market-data", "trading", "crypto"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.21.1",
+    "okx": "^0.0.0",
+    "zod": "^3.25.76"
+  }
+}
